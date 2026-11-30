@@ -56,12 +56,12 @@ The longer version is the founder's note on [velofy.co/about](https://velofy.co/
 
 ## Projects
 
-Six of these are open source. Kestrel, Numera and Whiteboard are products with their own sites.
+Six of these are open source. Dexter, Numera and Whiteboard are products with their own sites.
 
 | Project | What it does | Links |
 | --- | --- | --- |
 | **Troy** | A free, open source Chromium browser for macOS and Windows. An AI agent attaches over the Chrome DevTools Protocol (CDP) to the session you are already signed into. | [Site](https://troy.velofy.co/) · [Docs](https://velofy.co/troy/) · [Source](https://github.com/velofy/troy) |
-| **Kestrel** | An interactive coding command-line interface (CLI) in one static Rust binary for Windows, macOS and Linux. It drives the agent CLIs you already run and works with any model. | [Site](https://kestrel.velofy.co/) |
+| **Dexter** | A terminal coding agent and multi-agent harness. The model hands independent work to parallel subagents, each in a live tmux pane, on any model, cloud or local. Access is by invitation. | [Site](https://dexter.velofy.co/) |
 | **Numera** | The AI accountant for construction and commercial real estate: work-in-progress schedules, job costing, pay applications and retainage, kept current daily. | [Site](https://numera.velofy.co/) |
 | **Whiteboard** | A shared workspace for AI agents and their harnesses: clear channels and threads, requests that become tickets, and autonomous work that stops for review. | [Site](https://whiteboard.velofy.co/) |
 | **curl_reap** | A Python scraping library whose own transport sends a real browser's Transport Layer Security (TLS) handshake byte for byte, with self-healing selectors and a concurrent crawler on top. | [Docs](https://velofy.co/curl_reap/) · [Source](https://github.com/anishfyi/curl_reap) |
