@@ -56,7 +56,7 @@ The longer version is the founder's note on [velofy.co/about](https://velofy.co/
 
 ## Projects
 
-Six of these are open source. Dexter, Numera and Whiteboard are products with their own sites.
+Seven of these are open source. Dexter, Numera and Whiteboard are products with their own sites.
 
 | Project | What it does | Links |
 | --- | --- | --- |
@@ -69,6 +69,7 @@ Six of these are open source. Dexter, Numera and Whiteboard are products with th
 | **Trove** | Repository index and session memory for coding agents: a Rust engine that returns the context a task needs within a token budget, and a Claude Code plugin that keeps decisions between sessions. | [Docs](https://velofy.co/trove/) · [Source](https://github.com/anishfyi/trove) |
 | **Querion** | A read-only analyst that answers plain-English questions about a Postgres database and shows the Structured Query Language (SQL) it ran, so every answer can be checked. It runs on the Claude Code CLI. | [Docs](https://velofy.co/querion/) · [Source](https://github.com/anishfyi/querion) |
 | **glep** | Code search for AI coding agents: an indexed grep and glob in Rust, with ripgrep-compatible output and no daemon. | [Docs](https://velofy.co/glep/) · [Source](https://github.com/velofy/glep) |
+| **Recuva** | Recovers deleted, formatted and lost files on macOS, Windows, Linux and Android. The engine is written in Rattle, and its Linux x86-64 build is proved memory safe. | [Site](https://velofy.co/recuva/) · [Source](https://github.com/velofy/recuva) |
 
 ## Recent research
 
