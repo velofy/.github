@@ -1,7 +1,7 @@
 <a href="https://velofy.co/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="header/main-dark.svg">
-    <img src="header/main-light.svg" alt="Velofy at velofy.co, an applied artificial intelligence (AI) and security lab in Delhi, India: applied AI and security research for real work. Below, a grid of the lab's public commits, one rounded square per day, lit in gold by the number of commits that day." width="100%" height="364" align="left">
+    <img src="header/main-light.svg" alt="Velofy at velofy.co, an applied artificial intelligence (AI) and security lab in Delhi, India: applied AI and security research for real work." width="100%" height="196" align="left">
   </picture>
 </a>
 <a href="https://velofy.co/open-source/">
