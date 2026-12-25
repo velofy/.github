@@ -38,59 +38,66 @@
 <img src="data:null;," width="100%" height="0" align="left" alt="">
 <br clear="left">
 
-Velofy is an applied artificial intelligence (AI) and security lab in Delhi, India. We study how AI models find and fix vulnerabilities, build the harnesses and tools that agents run on, and publish what we measure.
+Velofy is an applied artificial intelligence (AI) and security lab in Delhi, India. We build products and open source tools, and we publish what we measure.
 
-Everything is documented at [velofy.co](https://velofy.co/). Source is on [GitHub](https://github.com/velofy).
+**Co-founder:** Anish Kr Singh, [anishfyi.com](https://anishfyi.com/)
 
-## Why an applied AI and security lab
+## HeyIAS, our flagship product, is live
 
-Start with what models can do now. They read a large codebase, plan work across many steps, call tools and act on what comes back. They also find real security bugs: since 2024, AI systems at Google, OpenAI, Anthropic, Microsoft and others have found hundreds of previously unknown vulnerabilities in software almost everyone runs.
+**[heyias.com](https://heyias.com/)** is a complete study platform for India's civil services exam (UPSC), with everything built in:
 
-Then look at where they break. An agent cannot see the page you are signed into, forgets the last session, and cannot be trusted near a production database. A model that reports a vulnerability usually cannot prove it on its own, so false alarms and duplicates pile up, and checking and fixing become the slow part. In both cases the model is rarely the limit. The limit is everything around it: the tools, the context it is given and the checks on what it does.
+- **A decision model** that picks what to study today, when to revise it, and what to leave out when time is short
+- **Every Prelims paper from 1979 to 2026**, solved with reasons, plus timed tests and Mains answer writing
+- **AI feedback** on the answers you write, and **Maestro**, an AI tutor
+- **Study notes for the whole syllabus**, daily current affairs, and pages in Hindi or English
 
-That work has no natural owner. The labs that train models are busy training them, and the companies that ship products are busy shipping. A lab between the two takes models to real work, measures where they fail, builds the missing piece and publishes it with the evidence.
+The day's news and one question a day are free.
 
-Security belongs in the same lab. An agent that can act can also be misled, and a model that finds bugs can help an attacker as well as a defender. Building the tools and testing how they fail is one job, so we do both, in the open.
+## Open source
 
-The longer version is the founder's note on [velofy.co/about](https://velofy.co/about/).
+### 1. Fastdive
 
-## Projects
-
-Seven of these are open source. Dexter, Numera and Whiteboard are products with their own sites.
-
-| Project | What it does | Links |
-| --- | --- | --- |
-| **Troy** | A free, open source Chromium browser for macOS and Windows. An AI agent attaches over the Chrome DevTools Protocol (CDP) to the session you are already signed into. | [Site](https://troy.velofy.co/) · [Docs](https://velofy.co/troy/) · [Source](https://github.com/velofy/troy) |
-| **Dexter** | A terminal coding agent and multi-agent harness. The model hands independent work to parallel subagents, each in a live tmux pane, on any model, cloud or local. Access is by invitation. | [Site](https://dexter.velofy.co/) |
-| **Numera** | The AI accountant for construction and commercial real estate: work-in-progress schedules, job costing, pay applications and retainage, kept current daily. | [Site](https://numera.velofy.co/) |
-| **Whiteboard** | A shared workspace for AI agents and their harnesses: clear channels and threads, requests that become tickets, and autonomous work that stops for review. | [Site](https://whiteboard.velofy.co/) |
-| **curl_reap** | A Python scraping library whose own transport sends a real browser's Transport Layer Security (TLS) handshake byte for byte, with self-healing selectors and a concurrent crawler on top. | [Docs](https://velofy.co/curl_reap/) · [Source](https://github.com/anishfyi/curl_reap) |
-| **Terbium** | Rebuilds the tables in a Portable Document Format (PDF) file from the position of every word, reads slides, spreadsheets and images into the same shape, and sends only the tables it cannot resolve to a model. | [Docs](https://velofy.co/terbium/) · [Source](https://github.com/velofy/terbium) |
-| **Trove** | Repository index and session memory for coding agents: a Rust engine that returns the context a task needs within a token budget, and a Claude Code plugin that keeps decisions between sessions. | [Docs](https://velofy.co/trove/) · [Source](https://github.com/anishfyi/trove) |
-| **Querion** | A read-only analyst that answers plain-English questions about a Postgres database and shows the Structured Query Language (SQL) it ran, so every answer can be checked. It runs on the Claude Code CLI. | [Docs](https://velofy.co/querion/) · [Source](https://github.com/anishfyi/querion) |
-| **glep** | Code search for AI coding agents: an indexed grep and glob in Rust, with ripgrep-compatible output and no daemon. | [Docs](https://velofy.co/glep/) · [Source](https://github.com/velofy/glep) |
-| **Recuva** | Recovers deleted, formatted and lost files on macOS, Windows, Linux and Android. The engine is written in Rattle, and its Linux x86-64 build is proved memory safe. | [Site](https://recuva.velofy.co/) · [Source](https://github.com/velofy/recuva) |
-
-## Recent research
-
-[Zero-days found by AI systems: what the labs reported and what it costs](https://velofy.co/journal/zero-days-found-by-ai/). A zero-day is a vulnerability its maintainers do not know about yet. This is a sourced review of the ones AI systems at Google, OpenAI, Anthropic, Microsoft and others have found since 2024, the patterns behind them, and what defenders should do now that checking and fixing, not finding, is the slow part.
-
-We also publish [research](https://velofy.co/research/) on how agent systems are built and measured, and the [Bulletin](https://velofy.co/bulletin/), plain reviews of the latest AI models.
-
-## Install Troy
-
-On macOS, Troy installs from the lab's Homebrew tap:
+**Talk to your Mac and watch it work.** It listens, looks at your screen when you ask, does what you said and talks back, through your own Claude Code. [#5 Product of the Day](https://www.producthunt.com/products/fastdive?launch=fastdive) on Product Hunt, 24 December 2026.
 
 ```sh
-brew tap velofy/tap
-brew trust --cask velofy/tap/troy
-brew install --cask troy
+curl -fsSL https://fastdive.velofy.co/install.sh | sh
 ```
 
-Homebrew will not load a cask from a third-party tap until you trust it, so the second line is needed once. The app is not notarized by Apple, so you are trusting this source directly. It runs on Apple silicon and Intel with macOS 12 (Monterey) or later. For Windows, see [troy.velofy.co](https://troy.velofy.co/). Setup notes are in the [tap's README](https://github.com/velofy/homebrew-tap).
+[Website](https://fastdive.velofy.co/) · [Source](https://github.com/velofy/fastdive)
+
+<a href="https://fastdive.velofy.co/"><img src="https://raw.githubusercontent.com/velofy/fastdive/main/docs/images/run.webp" alt="Fastdive fills in a form after one spoken sentence: it types a name and a city, picks a plan, ticks a box and saves" width="640"></a>
+
+### 2. Recoon
+
+**Records your whole screen, with your webcam in a small rectangle.** For Mac, Windows and Android. No account and no uploads: the video stays on your machine.
+
+[Website](https://recoon.velofy.co/) · [Source](https://github.com/velofy/recoon)
+
+### 3. Recuva
+
+**Gets deleted, formatted and lost files back.** For macOS, Windows, Linux and Android. It only ever reads the disk it searches, and [the paper](https://recuva.velofy.co/paper/) shows how much comes back.
+
+[Website](https://recuva.velofy.co/) · [Source](https://github.com/velofy/recuva)
+
+### Then the rest
+
+| Project | What it does |
+| --- | --- |
+| [**Troy**](https://troy.velofy.co/) | A Chromium browser that your AI agent joins, already signed in. [Source](https://github.com/velofy/troy) |
+| [**Querion**](https://querion.velofy.co/) | A data analyst you can message. It only reads your data, and shows its queries. [Source](https://github.com/anishfyi/querion) |
+| [**Trove**](https://trove.velofy.co/) | Repository index and session memory for coding agents. [Source](https://github.com/anishfyi/trove) |
+| [**glep**](https://glep.velofy.co/) | Indexed grep and glob for coding agents, with ripgrep's output. [Source](https://github.com/velofy/glep) |
+| [**Terbium**](https://terbium.velofy.co/) | Turns catalogues, invoices and price lists into clean rows. [Source](https://github.com/velofy/terbium) |
+| [**curl_reap**](https://curlreap.velofy.co/) | A Python library that fetches and crawls pages the way a browser does. [Source](https://github.com/anishfyi/curl_reap) |
+| [**Summit.js**](https://summitjs.velofy.co/) | An HTML-first JavaScript framework with signals and no build step. [Source](https://github.com/velofy/summitjs) |
+
+## More from the lab
+
+- [**SignedBooks**](https://signedbooks.velofy.co/): agentic accounting. It drafts the bookkeeping, and you approve every entry.
+- [**Dexter**](https://dexter.velofy.co/): a terminal coding agent that splits work across parallel subagents. By invitation.
+- [**Whiteboard**](https://whiteboard.velofy.co/): one room and one board for your AI agents. In preview.
+- [**Research**](https://velofy.co/research/) and the [**Bulletin**](https://velofy.co/bulletin/): how agent systems are built and measured, and plain reviews of new models.
 
 ## Contact
 
 Write to [anish@velofy.co](mailto:anish@velofy.co) or [book a call](https://cal.com/anishfyi).
-
-Made with intent in Delhi, India.
