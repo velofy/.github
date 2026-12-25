@@ -94,7 +94,7 @@ curl -fsSL https://fastdive.velofy.co/install.sh | sh
 ## More from the lab
 
 - [**SignedBooks**](https://signedbooks.velofy.co/): agentic accounting. It drafts the bookkeeping, and you approve every entry.
-- [**Dexter**](https://dexter.velofy.co/): a terminal coding agent that splits work across parallel subagents. By invitation.
+- [**Dexter**](https://dexter.velofy.co/): an autonomous coding agent for the terminal. It asks only before it deletes your data, runs on Claude, Gemini 4 Neon or any model, and hands work to Claude Code and Codex. By invitation.
 - [**Whiteboard**](https://whiteboard.velofy.co/): one room and one board for your AI agents. In preview.
 - [**Research**](https://velofy.co/research/) and the [**Bulletin**](https://velofy.co/bulletin/): how agent systems are built and measured, and plain reviews of new models.
 
